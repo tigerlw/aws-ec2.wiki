@@ -34,3 +34,6 @@ user:liuwei
 password:q74OPbINGMdWBDeF
 
 
+kibana  地址：http://kibana.ucloudlink.com/app
+用户名：liuwei  GxxtIPaGAqct
+
